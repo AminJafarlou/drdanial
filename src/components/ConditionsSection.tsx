@@ -45,10 +45,10 @@ export const ConditionsSection = () => {
   return (
     <section className="conditions-section py-12">
       <div className="text-center">
-        <div style={{ fontSize: '14px' }} className="font-bold text-sky-800">
+        <div style={{ fontSize: '14px' }} className="font-bold text-primary">
           {t('conditionsSubheader')}
         </div>
-        <div style={{ fontSize: '32px' }} className="mb-4 font-bold text-sky-900">
+        <div style={{ fontSize: '32px' }} className="mb-4 font-bold text-primary">
           {t('conditionsMainHeader')}
         </div>
       </div>
@@ -58,8 +58,8 @@ export const ConditionsSection = () => {
           {conditions.map((condition, index) => (
             <div key={index} className="bg-white p-6 rounded-xl">
               <div className="text-4xl mb-4">{condition.icon}</div>
-              <h3 className="text-sky-800 text-l font-semibold mb-2">{condition.title}</h3>
-              <p className="text-gray-400">{condition.description}</p>
+              <h3 className="text-primary text-l font-semibold mb-2">{condition.title}</h3>
+              <p className="text-muted">{condition.description}</p>
             </div>
           ))}
         </div>

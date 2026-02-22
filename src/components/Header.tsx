@@ -20,7 +20,7 @@ export function Header() {
 
   return (
     <header>
-      <div style={{ height: '102px' }} className="py-4 border-b border-blue-200">
+      <div style={{ height: '102px' }} className="py-4 border-b border-border">
         <div className="main-container flex items-center justify-between m-auto h-full">
           <div className="text-xl font-bold">logo</div>
 
@@ -36,7 +36,7 @@ export function Header() {
               {/* Language switcher (Globe icon) */}
               <button
                 onClick={() => setLangDrawerOpen(true)}
-                className="p-2 flex items-center gap-2 hover:text-blue-600"
+                className="p-2 flex items-center gap-2 hover:text-btn"
                 aria-label="Change language"
               >
                 <Globe size={20} />
@@ -44,7 +44,7 @@ export function Header() {
               </button>
 
               <Link href="#get-in-touch">
-                <button className="bg-blue-600 hover:bg-blue-800 text-white px-4 py-2 rounded-full cursor-pointer">
+                <button className="bg-btn hover:bg-btn-hover text-white px-4 py-2 rounded-full cursor-pointer">
                   {t('getInTouch')}
                 </button>
               </Link>
@@ -72,7 +72,7 @@ export function Header() {
 
         {/* Mobile Drawer */}
         <div
-          className={`fixed inset-0 z-50 bg-sky-950 transform transition-transform duration-300 ease-in-out ${
+          className={`fixed inset-0 z-50 bg-dark transform transition-transform duration-300 ease-in-out ${
             drawerOpen ? 'translate-x-0' : 'translate-x-full'
           }`}
         >
@@ -92,7 +92,7 @@ export function Header() {
               ))}
 
               <Link href="#get-in-touch" onClick={() => setDrawerOpen(false)}>
-                <button className="bg-white text-sky-800 px-6 py-3 rounded-full cursor-pointer w-full">
+                <button className="bg-white text-primary px-6 py-3 rounded-full cursor-pointer w-full">
                   {t('getInTouch')}
                 </button>
               </Link>
@@ -102,7 +102,7 @@ export function Header() {
 
         {/* Language Drawer */}
         <div
-          className={`fixed inset-0 z-50 bg-sky-950 transform transition-transform duration-300 ease-in-out ${
+          className={`fixed inset-0 z-50 bg-dark transform transition-transform duration-300 ease-in-out ${
             langDrawerOpen ? 'translate-x-0' : 'translate-x-full'
           }`}
         >
@@ -119,7 +119,7 @@ export function Header() {
                 href="/en"
                 locale="en"
                 onClick={() => setLangDrawerOpen(false)}
-                className={`${locale === 'en' ? 'font-bold text-blue-400' : 'text-white'}`}
+                className={`${locale === 'en' ? 'font-bold text-accent' : 'text-white'}`}
               >
                 English
               </Link>
@@ -127,7 +127,7 @@ export function Header() {
                 href="/fa"
                 locale="fa"
                 onClick={() => setLangDrawerOpen(false)}
-                className={`${locale === 'fa' ? 'font-bold text-blue-400' : 'text-white'}`}
+                className={`${locale === 'fa' ? 'font-bold text-accent' : 'text-white'}`}
               >
                 فارسی
               </Link>

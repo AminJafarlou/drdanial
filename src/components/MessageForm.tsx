@@ -46,7 +46,7 @@ export const MessageForm = () => {
     <form onSubmit={handleSubmit} className="space-y-4" noValidate>
       <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
         <div>
-          <label htmlFor="name" className="block text-sm font-medium text-gray-700 mb-1">
+          <label htmlFor="name" className="block text-sm font-medium text-label mb-1">
             {t('nameLabel')}
           </label>
           <input
@@ -56,14 +56,14 @@ export const MessageForm = () => {
             value={name}
             onChange={(e) => setName(e.target.value)}
             required
-            className="w-full rounded border border-gray-300 px-3 py-2 focus:outline-none focus:ring-2 focus:ring-indigo-500"
+            className="w-full rounded border border-input-border px-3 py-2 focus:outline-none focus:ring-2 focus:ring-focus"
             placeholder={t('namePlaceholder')}
             aria-required="true"
           />
         </div>
 
         <div>
-          <label htmlFor="email" className="block text-sm font-medium text-gray-700 mb-1">
+          <label htmlFor="email" className="block text-sm font-medium text-label mb-1">
             {t('emailLabel')}
           </label>
           <input
@@ -73,7 +73,7 @@ export const MessageForm = () => {
             value={email}
             onChange={(e) => setEmail(e.target.value)}
             required
-            className="w-full rounded border border-gray-300 px-3 py-2 focus:outline-none focus:ring-2 focus:ring-indigo-500"
+            className="w-full rounded border border-input-border px-3 py-2 focus:outline-none focus:ring-2 focus:ring-focus"
             placeholder={t('emailPlaceholder')}
             aria-required="true"
           />
@@ -81,7 +81,7 @@ export const MessageForm = () => {
       </div>
 
       <div>
-        <label htmlFor="phone" className="block text-sm font-medium text-gray-700 mb-1">
+        <label htmlFor="phone" className="block text-sm font-medium text-label mb-1">
           {t('phoneLabel')}
         </label>
         <input
@@ -90,13 +90,13 @@ export const MessageForm = () => {
           type="tel"
           value={phone}
           onChange={(e) => setPhone(e.target.value)}
-          className="w-full rounded border border-gray-300 px-3 py-2 focus:outline-none focus:ring-2 focus:ring-indigo-500"
+          className="w-full rounded border border-input-border px-3 py-2 focus:outline-none focus:ring-2 focus:ring-focus"
           placeholder={t('phonePlaceholder')}
         />
       </div>
 
       <div>
-        <label htmlFor="message" className="block text-sm font-medium text-gray-700 mb-1">
+        <label htmlFor="message" className="block text-sm font-medium text-label mb-1">
           {t('messageLabel')}
         </label>
         <textarea
@@ -105,7 +105,7 @@ export const MessageForm = () => {
           value={message}
           onChange={(e) => setMessage(e.target.value)}
           rows={5}
-          className="w-full rounded border border-gray-300 px-3 py-2 focus:outline-none focus:ring-2 focus:ring-indigo-500"
+          className="w-full rounded border border-input-border px-3 py-2 focus:outline-none focus:ring-2 focus:ring-focus"
           placeholder={t('messagePlaceholder')}
         />
       </div>
@@ -113,7 +113,7 @@ export const MessageForm = () => {
       <div>
         <button
           type="submit"
-          className="inline-flex items-center justify-center rounded-full bg-indigo-600 px-4 py-2 text-white hover:bg-indigo-700 disabled:opacity-50"
+          className="inline-flex items-center justify-center rounded-full bg-btn px-4 py-2 text-white hover:bg-btn-hover disabled:opacity-50"
           disabled={submitting}
         >
           {submitting ? t('sendingButton') : t('sendButton')}

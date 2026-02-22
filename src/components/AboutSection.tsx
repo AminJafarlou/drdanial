@@ -28,22 +28,22 @@ export function AboutSection() {
         </div>
         <div className="flex-2">
           <div className="text-start">
-            <div style={{ fontSize: '14px' }} className="mb-4 font-bold text-sky-800">
+            <div style={{ fontSize: '14px' }} className="mb-4 font-bold text-primary">
               {t('aboutSubheader')}
             </div>
-            <div style={{ fontSize: '44px' }} className="mb-4 font-bold text-sky-900">
+            <div style={{ fontSize: '44px' }} className="mb-4 font-bold text-primary">
               {t('aboutMainHeader')}
             </div>
-            <div style={{ fontSize: '16px' }} className="mb-4 text-neutral-400">
+            <div style={{ fontSize: '16px' }} className="mb-4 text-muted">
               {t('aboutDesc1')}
             </div>
-            <div style={{ fontSize: '16px' }} className="mb-8 text-neutral-400">
+            <div style={{ fontSize: '16px' }} className="mb-8 text-muted">
               {t('aboutDesc2')}
             </div>
-            <div style={{ fontSize: '16px' }} className="mb-8 text-neutral-400">
+            <div style={{ fontSize: '16px' }} className="mb-8 text-muted">
               {t('aboutDesc3')}
             </div>
-            <div style={{ fontSize: '16px' }} className="mb-8 text-neutral-400">
+            <div style={{ fontSize: '16px' }} className="mb-8 text-muted">
               {t('aboutDesc4')}
             </div>
           </div>

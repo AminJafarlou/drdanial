@@ -12,16 +12,16 @@ export function HeroSection() {
         </div>
         <div className="flex-1">
           <div className="text-start">
-            <div style={{ fontSize: '14px' }} className="mb-4 font-bold text-sky-800">
+            <div style={{ fontSize: '14px' }} className="mb-4 font-bold text-primary">
               {t('heroSubHeader')}
             </div>
-            <div style={{ fontSize: '44px' }} className="mb-4 font-bold text-sky-900">
+            <div style={{ fontSize: '44px' }} className="mb-4 font-bold text-primary">
               {t('heroMainHeader')}
             </div>
-            <div style={{ fontSize: '16px' }} className="mb-4 text-neutral-400">
+            <div style={{ fontSize: '16px' }} className="mb-4 text-muted">
               {t('heroDesc1')}
             </div>
-            <div style={{ fontSize: '16px' }} className="mb-8 text-neutral-400">
+            <div style={{ fontSize: '16px' }} className="mb-8 text-muted">
               {t('heroDesc2')}
             </div>
           </div>

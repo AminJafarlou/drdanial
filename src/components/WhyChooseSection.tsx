@@ -26,7 +26,7 @@ export const WhyChooseSection = () => {
           <div className='text-white mb-2 font-semibold text-lg'>
             {t('whyChooseDrJafarlou')}
           </div>
-          <div className="section-header mb-8" style={{ color: '#fff' }}>
+          <div className="section-header mb-8 text-white">
             {t('whyChooseMainHeader')}
             <span>{t('whyChooseMainHeaderSpan')}</span>
           </div>
