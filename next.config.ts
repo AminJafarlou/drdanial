@@ -1,9 +1,11 @@
-import { NextConfig } from 'next';
-import createNextIntlPlugin from 'next-intl/plugin';
- 
-const nextConfig: NextConfig = {
-    output: 'export'
+import type { NextConfig } from "next";
+import { basePath, siteUrl } from "./src/config/doctor";
+
+const config: NextConfig = {
+  output: "export",
+  trailingSlash: true,
+  basePath,
+  images: { unoptimized: true },
+  env: { SITE_URL: siteUrl },
 };
- 
-const withNextIntl = createNextIntlPlugin();
-export default withNextIntl(nextConfig);
+export default config;
