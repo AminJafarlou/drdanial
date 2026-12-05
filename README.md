@@ -1,5 +1,5 @@
 # Dr. Danial Jafarlou
-Bilingual, statically exported Next.js and Tailwind CSS physician profile. Persian is served at the root and English at /en/. The previous /fa/ address still works and points search engines to the root. Each language has dedicated services, physician biography and appointments pages under its language prefix. The Persian interface uses the bundled Vazirmatn variable font, licensed under the SIL Open Font License in src/app/fonts/OFL.txt.
+Bilingual, statically exported Next.js and Tailwind CSS physician profile. Persian is served at the root and English at /en/. The previous /fa/ address still works and points search engines to the root. Each language has dedicated services, physician biography and appointments pages under its language prefix. Both languages use the bundled Vazirmatn variable font, licensed under the SIL Open Font License in src/app/fonts/OFL.txt.
 
 ## Edit the profile
 Update `src/config/doctor.ts` for the name, specialty, location, content in both languages, contact details, portrait and logo. The same file holds the fellowship, appointment profiles and Instagram URL. A future admin service can supply this data at build time and trigger a rebuild after edits. Empty contact fields stay hidden. Images are local files in `public/images/`.
